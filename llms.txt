@@ -1,0 +1,37 @@
+# R y aplicaciones interactivas
+
+> Programación en R, gráficos dinámicos y aplicaciones Shiny para el análisis de datos: el lenguaje, el tidyverse, ggplot2, htmlwidgets, Quarto y Shiny, con código que se ejecuta en la página con webR.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/programacion-r/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/programacion-r/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/programacion-r/temario.md)
+
+## Parte 1 · El lenguaje
+
+- [01. R y su mundo](https://aaramirez.github.io/programacion-r/01-r-y-su-mundo.md)
+- [02. Vectores y tipos](https://aaramirez.github.io/programacion-r/02-vectores-y-tipos.md)
+- [03. Estructuras de datos](https://aaramirez.github.io/programacion-r/03-estructuras-de-datos.md)
+- [04. Funciones y entornos](https://aaramirez.github.io/programacion-r/04-funciones-y-entornos.md)
+
+## Parte 2 · Programar bien en R
+
+- [05. El tidyverse](https://aaramirez.github.io/programacion-r/05-tidyverse.md)
+- [06. Objetos y paquetes](https://aaramirez.github.io/programacion-r/06-objetos-y-paquetes.md)
+
+## Parte 3 · Gráficos
+
+- [07. ggplot2](https://aaramirez.github.io/programacion-r/07-ggplot2.md)
+- [08. Gráficos dinámicos](https://aaramirez.github.io/programacion-r/08-graficos-dinamicos.md)
+- [09. Documentos con Quarto](https://aaramirez.github.io/programacion-r/09-documentos-con-quarto.md)
+
+## Parte 4 · Aplicaciones Shiny
+
+- [10. La primera aplicación](https://aaramirez.github.io/programacion-r/10-primera-app-shiny.md)
+- [11. Reactividad](https://aaramirez.github.io/programacion-r/11-reactividad.md)
+- [12. Aplicaciones grandes](https://aaramirez.github.io/programacion-r/12-aplicaciones-grandes.md)
+- [13. Probar y publicar](https://aaramirez.github.io/programacion-r/13-probar-y-publicar.md)
+- [14. Proyecto integrador](https://aaramirez.github.io/programacion-r/14-proyecto-integrador.md)
